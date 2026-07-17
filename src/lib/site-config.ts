@@ -1,6 +1,6 @@
 export const site = {
-  name: "Victor Mwirigi",
-  shortName: "Mwirigi Geospatial",
+  name: "Victor Geospatial",
+  shortName: "Victor Geospatial",
   role: "Geospatial Information Science Professional",
   tagline: "Accurate Surveying & GIS Solutions for Smarter Land Decisions",
   intro:

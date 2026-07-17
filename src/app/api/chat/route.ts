@@ -86,7 +86,6 @@ export async function POST(req: Request) {
             {
               type: "text",
               text: buildSystemPrompt(),
-              cache_control: { type: "ephemeral" },
             },
           ],
           messages: parsed.data.messages,

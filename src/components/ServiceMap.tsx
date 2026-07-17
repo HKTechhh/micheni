@@ -39,7 +39,7 @@ export default function ServiceMap() {
       },
       center: [37.9062, 0.0236], // Kenya centre
       zoom: 5.4,
-      attributionControl: true,
+      attributionControl: {},
     });
 
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
